@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated DC^3 (DiverseCalib) paper."
+title: "DC^3 (DiverseCalib) for Post-Training Quantization via Density-Constrained Coreset Calibration"
+type: software
+authors:
+  - family-names: Cui
+    given-names: Xingjie
+  - family-names: He
+    given-names: Xiongwei
+preferred-citation:
+  type: article
+  title: "DC^3: DiverseCalib for Post-Training Quantization via Density-Constrained Coreset Calibration"
+  authors:
+    - family-names: Cui
+      given-names: Xingjie
+    - family-names: He
+      given-names: Xiongwei
+  year: 2026
+  notes: "Manuscript; update with venue/arXiv/DOI when available."
+

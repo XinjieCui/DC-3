@@ -1,0 +1,23 @@
+# Minimal dependencies for DC^3 / DiverseCalib utilities (pool -> embed -> select).
+#
+# Notes:
+# - APHQ-ViT and QwT have their own environment requirements for full PTQ runs.
+# - This file focuses on the shared calibration-pool/selection utilities and the paper figure script.
+
+# D8: pool scan/check
+Pillow>=9.5
+
+# D9/D10: embeddings + selection
+numpy>=1.23
+pandas>=2.0
+scikit-learn>=1.2
+
+# D9: embedding extraction (timm models)
+torch>=2.0
+torchvision>=0.15
+timm>=0.9
+
+# experiments/plot_dc3_mechanism.py
+matplotlib>=3.7
+umap-learn>=0.5
+
